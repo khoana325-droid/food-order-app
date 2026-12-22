@@ -24,7 +24,6 @@ const MON = [
   ['uong', 'Trà đá', 5000, 'tra-da', '🧊'],
   ['uong', 'Trà đào', 25000, 'tra-dao', '🍑'],
   ['uong', 'Trà sữa', 30000, 'tra-sua', '🧋'],
-  ['uong', 'Nước ngọt', 15000, 'mirinda', '🥤'],
   ['uong', 'Cà phê sữa', 20000, 'ca-phe', '☕'],
   ['uong', 'Nước cam', 25000, 'nuoc-cam', '🍊'],
   ['uong', 'Sinh tố bơ', 30000, 'sinh-to-bo', '🥑'],
