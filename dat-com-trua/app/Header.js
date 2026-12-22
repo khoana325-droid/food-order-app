@@ -16,7 +16,7 @@ export default function Header() {
       {q && <style>{'[data-ten]:not([data-ten*="' + q + '"]){display:none!important}'}</style>}
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 20 }}>
         <div style={{ fontSize: 52, width: 90, height: 90, borderRadius: 20, background: '#fff6ea',
-          border: '4px solid #ffc66b', display: 'grid', placeItems: 'center' }}>🍱</div>
+          border: '4px solid #ffc66b', display: 'grid', placeItems: 'center' }}><img src="/logo.png" alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 16 }} /></div>
         <div style={{ flex: 1, minWidth: 220 }}>
           <h1 style={{ margin: 0, fontSize: 'clamp(26px, 5vw, 44px)' }}>CƠM TRƯA NGON</h1>
           <p style={{ margin: '6px 0 0', opacity: 0.9 }}>Nóng hổi mỗi ngày • Giao tận bàn 🛵</p>
@@ -26,7 +26,7 @@ export default function Header() {
           {DANH_GIA && <span style={{ ...nhan, background: '#ffd978', color: '#5a3200' }}>⭐ {DANH_GIA}</span>}
         </div>
       </div>
-      <input value={tim} onChange={(e) => setTim(e.target.value)} aria-label="Tìm món ăn"
+      <input suppressHydrationWarning value={tim} onChange={(e) => setTim(e.target.value)} aria-label="Tìm món ăn"
         placeholder="🔍 Tìm món ăn (cơm, bún, mì...)"
         style={{ width: '100%', boxSizing: 'border-box', marginTop: 22, padding: '14px 18px',
           fontSize: 16, borderRadius: 14, border: '1px solid #ffffff80',
